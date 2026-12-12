@@ -1,0 +1,10 @@
+node_modules/
+.vercel/
+*.sqlite
+*.sqlite-*
+data/
+uploads/
+.env
+.env.*
+export-*.json
+*-export.json
